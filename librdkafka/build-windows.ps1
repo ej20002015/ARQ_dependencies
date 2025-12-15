@@ -119,6 +119,7 @@ Copy-Item -Path "$srcReleaseDir\librdkafka.lib" -Destination "$installDir\releas
 Write-Host "--- Copying include and cmake files... ---" -ForegroundColor Yellow
 New-Item -ItemType Directory -Path "$installDir\include\librdkafka" | Out-Null
 Copy-Item -Path "librdkafka\src-cpp\rdkafkacpp.h" -Destination "$installDir\include\librdkafka\rdkafkacpp.h" -Force
+Copy-Item -Path "librdkafka\src\rdkafka.h" -Destination "$installDir\include\librdkafka\rdkafka.h" -Force
 
 $cmakeModulePath = (Resolve-Path $cmakeModule).Path
 if (-Not (Test-Path $cmakeModulePath)) {
