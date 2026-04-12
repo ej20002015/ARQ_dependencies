@@ -18,10 +18,10 @@ Build, install and create zip by running:
 
 ### Linux
 
-librdkafka linux build instructions can be found [here](https://github.com/confluentinc/librdkafka/blob/master/README.md)
+redis-plus-plus linux build instructions can be found [here](https://github.com/sewenew/redis-plus-plus?tab=readme-ov-file#install-redis-plus-plus)
 
 #### Running
 
 Build, install and create librdkafka tarball package by running:
 
-`./build-linux.sh -v v2.12.0 -b ../.build -i ../.install -p ../.package`
+`./build-linux.sh -v 1.3.15 -b ../.build -i ../.install -p ../.package`
