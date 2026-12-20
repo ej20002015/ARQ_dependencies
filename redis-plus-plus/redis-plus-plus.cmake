@@ -56,7 +56,7 @@ else() # Linux/Unix (assuming .a static libraries)
     # --- Properties for C Target (hiredis::hiredis) ---
     set_target_properties(hiredis::hiredis PROPERTIES
         INTERFACE_INCLUDE_DIRECTORIES "${REDISPP_INCLUDE_DIR}"
-        IMPORTED_LOCATION_DEBUG          "${REDISPP_DEBUG_LIB_DIR}/libhiredis.a"
+        IMPORTED_LOCATION_DEBUG          "${REDISPP_DEBUG_LIB_DIR}/libhiredisd.a"
         IMPORTED_LOCATION_RELEASE        "${REDISPP_RELEASE_LIB_DIR}/libhiredis.a"
         IMPORTED_LOCATION_RELWITHDEBINFO "${REDISPP_RELEASE_LIB_DIR}/libhiredis.a"
         IMPORTED_LOCATION_MINSIZEREL     "${REDISPP_RELEASE_LIB_DIR}/libhiredis.a"
@@ -69,6 +69,6 @@ else() # Linux/Unix (assuming .a static libraries)
         IMPORTED_LOCATION_RELEASE        "${REDISPP_RELEASE_LIB_DIR}/libredis++.a"
         IMPORTED_LOCATION_RELWITHDEBINFO "${REDISPP_RELEASE_LIB_DIR}/libredis++.a"
         IMPORTED_LOCATION_MINSIZEREL     "${REDISPP_RELEASE_LIB_DIR}/libredis++.a"
-        INTERFACE_LINK_LIBRARIES "pthread"
+        INTERFACE_LINK_LIBRARIES "hiredis::hiredis;pthread"
     )
 endif()
